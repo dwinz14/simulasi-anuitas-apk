@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi Kredit",
+  "description": "Aplikasi Simulasi Kredit Flat dan Anuitas dengan desain Bento Grid",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
